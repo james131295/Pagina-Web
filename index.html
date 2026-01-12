@@ -1,0 +1,488 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="Jaime GC" />
+    <meta name="copyright" content="Propietario de los derechos" />
+    <link rel="icon" href="https://graficatessen.es/wp-content/uploads/2017/08/curro-mascota-expo.jpg" />
+    <title>Guía gastronómica de Sevilla con reserva online</title>
+</head>
+
+<body>
+    <header style="background-color: rgb(247, 62, 62);">
+        <h1 style="color:rgb(255, 255, 255)"> Guía gastronómica de Sevilla con reserva online</h1>
+    </header>
+    <main>
+
+        <div id="presentación">
+            <h2><i>Breve presentación...</i></h2>
+            <p><i>¡Bienvenido a la web que todo sevillano y no tan sevillano desea encontrar!</p>
+            <p>Aquí descubriras los lugares más sorprendentes de Sevilla, ya sea para tomarte una caña, tapear o darte
+                un homenaje
+                si te apetece, entre todas las opciones.</p>
+            <p>Veremos bares típicos de Sevilla y las últimas incorporaciones más innovadoras. ¡Adentraté a descubrir la
+                Sevilla gastronómica!</i></p>
+        </div>
+
+        <section id="reservas">
+            <h2>¡Haz tu reserva! Con descuento</h2>
+            <p>Obten un 10% de descuento en tu próxima reserva de restaurante si lo haces con nosotros.</p>
+            <p>Envíenos su solicitud, y le contestaremos a su e-mail si la reserva pudo ser realizada el descuento.</p>
+            <p><sub><u>Descuentos sujeto a condiciones establecidas por cada establecimiento.</u></sub></p>
+            <form>
+                <fieldset style="background-color: rgb(229, 110, 110);">
+                    <label for="nombre">Nombre restaurante / bar :</label>
+                    <input type="text" name="restaurante" placeholder="Nombre restaurante" required>
+                    <label for="fecha">Fecha de reserva: </label>
+                    <input type="date" name="fecha" required>
+                    <label for="seleccionar ">Elige una opción:</label>
+                    <select name="seleccionar" required>
+                        <option value="opcion1">Almuerzo</option>
+                        <option value="opcion2">Cena</option>
+                    </select>
+                    <label for="personas">Número de personas:</label>
+                    <input type="number" name="personas" min="1" max="50" value="1" required>
+                    <label for="telefono">Teléfono de contacto: </label>
+                    <input type="tel" name="telefono" placeholder="Teléfono" required><br>
+                    <label type="email">Correo de contacto: </label>
+                    <input type="email" name="email" placeholder="Correo" required>
+                    Preferencia de mesa:
+                    <label for="eleccion_unica">
+                        Interior
+                        <input type="radio" name="eleccion_unica">
+                    </label>
+                    <label for="eleccion_unica">
+                        Terraza
+                        <input type="radio" name="eleccion_unica">
+                    </label>
+                    <label for="area-de-texto">
+                        Información adicional:
+                        <textarea name="area-de-texto" cols="35" rows="1" minlength="0" maxlength="50"
+                            placeholder="Introduzca aquí otras preferencias"></textarea>
+                    </label>
+                    <br><br>
+                    <input type="submit" value="Reservar">
+                    <input type="reset" value="Limpiar">
+                </fieldset>
+            </form>
+
+        </section>
+
+        <h2>Índice</h2>
+        <nav>
+            <p>A continuación tienes un listado que te manda directamente al artículo sobre el que estes interesado.</p>
+            <p style="color:rgb(255, 115, 0)">¡Pulsa y descubre donde ir con tus amigos!</p>
+            <a href="#cañas"><img src="Imagenes/logo cv.png" alt="las mejores cervezas" width="200"></a>
+            <a href="#gastrobares"><img src="Imagenes/logo resta.png" alt="los mejores restaurantes" width="200"></a>
+            <a href="#SteakHouse"><img src="Imagenes/logo carne.png" alt="las mejores carnes" width="200"></a>
+            <a href="#restaurantesSorprendentes"><img src="Imagenes/logo sorpre.png" alr="restaurantes sorprendentes"
+                    width="200"></a>
+            <a href="#clasicos"><img src="Imagenes/tapas.png" alt="las mejores tapas" width="200"></a>
+        </nav>
+        <hr><br>
+        <hr>
+        <section id="cañas">
+            <h2 style="color:rgb(2, 2, 146);">¡Para tomar cañas!</h2>
+            <p>A todos nos gusta tomarnos una buena caña con nuestros amigos. Aquí te puesto un listado de mis lugares
+                favoritos:</p>
+            <ul>
+                <li>Cerveceria Europa</li>
+                <li>Maquila</li>
+                <li>Bodeguita el Salvador</li>
+                <li>Bierkraft</li>
+                <li>Factoría Cruzcampo</li>
+                <li>El Rinconcillo</li>
+            </ul>
+            <p>Aquí abajo os dejaré ahora una tabla comparativa, por un lado tenemos <b>Cerveceria Europa</b> un clásico
+                en
+                la zona Nervión, donde destacamos su amplia variedad de cervezas internacionales.</p>
+            <p>Cerca de esta misma zona nos encontramos con <b>Factoría Cruzcampo</b>, la antigua fábrica de Cruzcampo,
+                donde podemos disfrutar de toda la gama
+                de Cruzcampo además de poder tapear platos de gran variedad.</p>
+            <p>Especial mención a la <b>Bodeguita el Salvador</b> y <b>El Rinconcillo</b> que llevan años acompañandonos
+                y
+                nunca nos defrauda. El
+                resto de Cervecerias ofrecen productos artesanales, que os recomiendo que vayais a probarlas.</p>
+
+            <table border="3">
+                <caption><b>¡Mi puntuación!</b></caption>
+                <thead style="background-color: rgb(7, 97, 22);color: white">
+                    <th>Nombre</th>
+                    <th>Tipo Cv</th>
+                    <th>Ubicación</th>
+                    <th>Terraza</th>
+                    <th>Puntuación</th>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Cerveceria Europa</td>
+                        <td>Internacional</td>
+                        <td>Nervión</td>
+                        <td>Si</td>
+                        <td>8 / 10</td>
+                    </tr>
+                    <tr>
+                        <td>Maquila</td>
+                        <td>Artesanal</td>
+                        <td>Alameda de Hércules</td>
+                        <td>Si</td>
+                        <td>7.5 / 10</td>
+                    </tr>
+                    <tr>
+                        <td>Bodeguita el Salvador</td>
+                        <td>Clásicas</td>
+                        <td>Plaza del Salvador</td>
+                        <td>Si</td>
+                        <td>9 / 10</td>
+                    </tr>
+                    <tr>
+                        <td>Bierkraft</td>
+                        <td>Artesanal</td>
+                        <td>Alameda de Hércules</td>
+                        <td>Si</td>
+                        <td>7 / 10</td>
+                    </tr>
+                    <tr>
+                        <td>Factoría Cruzcampo</td>
+                        <td>Variedad Cruzcampo</td>
+                        <td>Nervión</td>
+                        <td>Si</td>
+                        <td>9 / 10</td>
+                    </tr>
+                    <tr>
+                        <td>El Rinconcillo</td>
+                        <td>Clásica</td>
+                        <td>Centro</td>
+                        <td>No</td>
+                        <td>10 / 10</td>
+                    </tr>
+                </tbody>
+            </table>
+            <p>La mención de honor va para <u>El Rinconcillo</u> el bar más antiguo de Sevilla y de España, abrió sus
+                puertas en 1670. Llevan más de 300 años tirando la caña perfecta.</p>
+            <p>Recuerda si deseas saber más sobre este local, pulsa aquí: </p>
+            <a href="cervezas.html" target="_blank"><img src="Imagenes/Ampliar información (1).png"
+                    alt="ampliar informacion" width=""></a>
+
+        </section>
+        <br><br><br>
+        <section id="gastrobares">
+            <h2 style="color:rgb(2, 2, 146);">¡Gastrobares!</h2>
+            <p>Si te apetece salir a la calle y tomar con tus amigos tapas ligeras, con un buen vermut, vino o cerveza.
+            </p>
+            <p>¡Este es tu listado! Podríamos considerar esta categoría como nueva en la sociedad, antiguamente este
+                tipo de bares se llamaban <del>tabernas o posadas.</del></p>
+            <ul>
+                <li>María Trifulca</li>
+                <li>Veloute</li>
+                <li>Castizo</li>
+                <li>Perro viejo</li>
+                <li>La barca de calderon</li>
+            </ul>
+            <p>Si sois de la ciudad os sonaran gran parte de los nombres, ya que son bien conocidos.</p>
+            <p>Poco más que comentar os dejo la tabla aquí abajo:</p>
+            <table border="3">
+                <caption><b>¡Mi puntuación!</b></caption>
+                <thead style="background-color: rgb(44, 188, 255);color: white">
+                    <th>Nombre</th>
+                    <th>Precios</th>
+                    <th>Ubicación</th>
+                    <th>Terraza</th>
+                    <th>Puntuación</th>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Maria Trifulca</td>
+                        <td>Elevados</td>
+                        <td>Altozano</td>
+                        <td>Si</td>
+                        <td>9 / 10</td>
+                    </tr>
+                    <tr>
+                        <td>Veloute</td>
+                        <td>Medio-alto</td>
+                        <td>Buhaira</td>
+                        <td>No</td>
+                        <td>8.5 / 10</td>
+                    </tr>
+                    <tr>
+                        <td>Castizo</td>
+                        <td>Medio</td>
+                        <td>Centro</td>
+                        <td>No</td>
+                        <td>8 / 10</td>
+                    </tr>
+                    <tr>
+                        <td>Perro viejo</td>
+                        <td>Medio</td>
+                        <td>Centro</td>
+                        <td>No</td>
+                        <td>7 / 10</td>
+                    </tr>
+                    <tr>
+                        <td>La barca de calderon</td>
+                        <td>Elevado</td>
+                        <td>Triana</td>
+                        <td>Si</td>
+                        <td>8 / 10</td>
+                    </tr>
+
+                </tbody>
+            </table>
+            <p>Nuestra mención de honor en esta ocasión se la lleva <u>Perro Viejo</u>, y diréis pero si es la de
+                puntuación más baja.</p>
+            <p>Sí, pero a nivel ubicación, precios y servicio de los camarero, se lleva nuestra medalla de honor. </p>
+            <p>Recuerda si deseas saber más sobre este local, pulsa aquí: </p>
+            <a href="gastrobares.html" target="_blank"><img src="Imagenes/Ampliar información (1).png"
+                    alt="ampliar informacion" width=""></a>
+        </section>
+        <br><br><br>
+
+        <section id="SteakHouse">
+            <h2 style="color:rgb(2, 2, 146);">¡Restaurantes de carnes Gourmet!</h2>
+            <p>Es hora de saber donde ir a tomar las mejores carnes de Sevilla, podríamos hacer un listado inmenso, pero
+                he escogido los más especiales en esta ocasión.</p>
+            <p>En esta ocasión he incluido también pueblos de los alrededores. Listado de asadores: </p>
+            <ul>
+                <li>Ventorrillo Canario</li>
+                <li>La choza Manuela</li>
+                <li>Asador La burra</li>
+                <li>La quinta braseria</li>
+            </ul>
+            <p>Hora de conocer mi opinión sobre los asadores más aclamados de toda Sevilla</p>
+
+            <table border="3">
+                <caption><b>¡Mi puntuación!</b></caption>
+                <thead style="background-color: rgb(255, 179, 117);color: white">
+                    <th>Nombre</th>
+                    <TH>Cocinado</TH>
+                    <th>Precios</th>
+                    <th>Ubicación</th>
+                    <th>Terraza</th>
+                    <th>Puntuación</th>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Ventorrillo Canario</td>
+                        <td>Brasa / Horno</td>
+                        <td>Elevados</td>
+                        <td>Santiponce</td>
+                        <td>No</td>
+                        <td>9 / 10</td>
+                    </tr>
+                    <tr>
+                        <td>La choza Manuela</td>
+                        <td>Brasa</td>
+                        <td>Bajo</td>
+                        <td>Bormujos</td>
+                        <td>Si</td>
+                        <td>8 / 10</td>
+                    </tr>
+                    <tr>
+                        <td>Asador La burra</td>
+                        <td>Brasa / Horno</td>
+                        <td>Medio</td>
+                        <td>Afueras de Sevilla </td>
+                        <td>No</td>
+                        <td>7.5 / 10</td>
+                    </tr>
+                    <tr>
+                        <td>La quinta braseria</td>
+                        <td>Brasa</td>
+                        <td>Medio</td>
+                        <td>Las setas de Sevilla</td>
+                        <td>No</td>
+                        <td>9/ 10</td>
+                    </tr>
+
+                </tbody>
+            </table>
+            <p>La mención especial va para el mi sitio por excelencia donde suelo ir cada vez que puedo, se encuentra a
+                tan solo 15 minutos de Sevilla.</p>
+            <p>Ese sitio es <u>La choza Manuela</u> familias completas van a disfrutar de sus carnes todos los fines de
+                semana.</p>
+            <p>Recuerda si deseas saber más sobre este local, pulsa aquí: </p>
+            <a href="SteakHouse.html" target="_blank"><img src="Imagenes/Ampliar información (1).png"
+                    alt="ampliar informacion" width=""></a>
+        </section>
+        <br><br><br>
+        <section id="restaurantesSorprendentes">
+            <h2 style="color:rgb(2, 2, 146);">¡Restaurantes especiales!</h2>
+            <p>Si deseas sorprender a tu cita, o si tienes que cerrar un trato importante en tu empresa. Estos son tus
+                restaurantes,
+                económicamente son los más caros de todos los listados aportados en la página, pero nunca te
+                defraudaran.
+            </p>
+            <p>Deberíais de visitar estos lugares al menos una vez en vuestra vida. Veamos el listado: </p>
+            <ul>
+                <li>Maquiavelo</li>
+                <li>Voltereta París</li>
+                <li>Abantal</li>
+                <li>Tribeca</li>
+            </ul>
+            <p>Actualmente son los lugares más exóticos de toda Sevilla, os dejo mi experiencias: </p>
+            <table border="3">
+                <caption><b>¡Mi puntuación!</b></caption>
+                <thead style="background-color: rgb(217, 147, 255);color: white">
+                    <th>Nombre</th>
+                    <TH>Especialización</TH>
+                    <th>Precios</th>
+                    <th>Ubicación</th>
+                    <th>Terraza</th>
+                    <th>Puntuación</th>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Maquiavelo</td>
+                        <td>Shows mientras comes</td>
+                        <td>Elevandos 50€ pax</td>
+                        <td>Muelle de las Delicias</td>
+                        <td>Si</td>
+                        <td>9.5 / 10</td>
+                    </tr>
+                    <tr>
+                        <td>Voltereta París</td>
+                        <td>Temático de París</td>
+                        <td>Medio 35€ pax</td>
+                        <td>Nervión</td>
+                        <td>Si</td>
+                        <td>9 / 10</td>
+                    </tr>
+                    <tr>
+                        <td>Abantal</td>
+                        <td>Estrella Michellin</td>
+                        <td>Muy elevado 130€ pax</td>
+                        <td>Santa Justa </td>
+                        <td>No</td>
+                        <td>10 / 10</td>
+                    </tr>
+                    <tr>
+                        <td>Tribeca</td>
+                        <td>Especialización en pescados</td>
+                        <td>Muy elevado 100€ pax</td>
+                        <td>Buhaira</td>
+                        <td>Si</td>
+                        <td>8.9/ 10</td>
+                    </tr>
+
+                </tbody>
+            </table>
+            <p>La mención especial va sin ninguna duda dirigida para <u>Abantal</u>, fue el primer restaurante de
+                Sevilla en obtener una <b>Estrella Michellin</b> en 2008.</p>
+            <p>Desde entonces, el chef Julio Fernández Quintero ha conseguido mantener este prestigioso reconocimiento
+                de forma ininterrumpida, consolidando a Abantal como un referente histórico de la alta cocina en
+                Sevilla. Durante muchos años fue el único restaurante con esta distinción en la capital hispalense.</p>
+            <p>Recuerda si deseas saber más sobre este local, pulsa aquí:</p>
+            <a href="restaurantesSorprendentes.html" target="_blank"><img src="Imagenes/Ampliar información (1).png"
+                    alt="ampliar informacion" width=""></a>
+
+        </section>
+        <section id="clasicos">
+            <h2 style="color:rgb(2, 2, 146);">¡Bares de tapeo!</h2>
+            <p>No nos podía faltar donde tapear por Sevilla, da igual a la hora que vayamos que siempren estan llenos.
+                Tienen una esencia que ningún otro tipo de negocio les puede hacer frente.</p>
+            <p>Veamos mis clásicos: </p>
+            <ul>
+                <li>Casa Morales</li>
+                <li>Bodeguita Romero</li>
+                <li>Casa Ricardo</li>
+                <li>Las Teresas</li>
+            </ul>
+            <p>La puntuación en estos bares es meramente objetiva, porque cada uno tiene una especialización donde
+                destacan.</p>
+            <table border="3">
+                <caption><b>¡Mi puntuación!</b></caption>
+                <thead style="background-color: rgb(101, 248, 111);color: white">
+                    <th>Nombre</th>
+                    <TH>Plato estrella</TH>
+                    <th>Precios</th>
+                    <th>Ubicación</th>
+                    <th>Terraza</th>
+                    <th>Puntuación</th>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Casa Morales</td>
+                        <td>Guisos caseros</td>
+                        <td>Económico</td>
+                        <td>Catedral de Sevilla</td>
+                        <td>No</td>
+                        <td>8.7 / 10</td>
+                    </tr>
+                    <tr>
+                        <td>Bodeguita Romero</td>
+                        <td>Montadito de pringá</td>
+                        <td>Bajo</td>
+                        <td>Plaza de toros</td>
+                        <td>Si</td>
+                        <td>9.5 / 10</td>
+                    </tr>
+                    <tr>
+                        <td>Casa Ricardo</td>
+                        <td>Croquetas</td>
+                        <td>Medio</td>
+                        <td>Alameda de Hércules </td>
+                        <td>No</td>
+                        <td>9 / 10</td>
+                    </tr>
+                    <tr>
+                        <td>Las Teresas</td>
+                        <td>Jamón y frituras</td>
+                        <td>Medio</td>
+                        <td>Barrio de Santa Cruz</td>
+                        <td>Si</td>
+                        <td>8.5/ 10</td>
+                    </tr>
+
+                </tbody>
+            </table>
+            <p>La mención especial es para <u>Casa Morales</u>, ofrece una experiencia visual única porque puedes comer
+                literalmente entre tinajas de barro gigantes donde antiguamente se almacenaba el vino.</p>
+            <p>Estaba duda en si darle la mención especial también a <u>Bodeguita Romero</u> es un clásico entre los
+                Sevillanos, si deseas disfrutar de los mejores montaditos de la ciudad, junto a una buena Cruzcampo o
+                vino.</p>
+            <p>Recuerda si deseas saber más sobre este local, pulsa aquí:</p>
+            <a href="tapas.html" target="_blank"><img src="Imagenes/Ampliar información (1).png"
+                    alt="ampliar informacion" width=""></a>
+            <br><br><br>
+            <hr>
+        </section>
+        <nav>
+            <a href="#presentación">Inicio</a>
+            <a href="#cañas">Las mejores cervezas</a>
+            <a href="#gastrobares">Los mejores restaurantes</a>
+            <a href="#SteakHouse">Las mejores carnes</a>
+            <a href="#restaurantesSorprendentes">Restaurantes sorprendentes</a>
+            <a href="#clasicos">Las mejores tapas </a>
+        </nav>
+        <br>
+    </main>
+    <footer style="background-color: rgb(247, 62, 62); color: white; text-align: center;">
+        <div style="display: flex; justify-content: space-around; flex-wrap: wrap;">
+            <div style="width: 300px;">
+                <h3>Sobre Nosotros</h3>
+                <p>Tu guía de confianza para descubrir los mejores sabores de Sevilla.</p>
+            </div>
+
+            <div style="width: 300px;">
+                <h3>Redes</h3>
+                <p>📸 Instagram - 🎥 TikTok</p>
+                <p>@SevillaGastroReserva</p>
+            </div>
+
+            <div style="width: 300px;">
+                <h3>Autor</h3>
+                <p>Jaime Gómez - 1º DAM</p>
+                <p>IES Francisco Rodríguez Marín</p>
+                <a href="mailto:jgomcha155@g.educaand.es">Contactar</a>
+            </div>
+        </div>
+        <hr>
+        <p>2025 - Guía Gastronómica de Sevilla.</p>
+        <br>
+    </footer>
+</body>
+
+</html>
